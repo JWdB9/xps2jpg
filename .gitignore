@@ -1,0 +1,9 @@
+# Build output
+/target/
+/dist/
+/release/
+
+# Local sample files (real MFD screenshots) and the old program folder
+/2.testfiles/
+/testfiles/
+/1.original/
